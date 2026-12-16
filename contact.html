@@ -1,126 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | KT Photography</title>
-    <link rel="stylesheet" href="style.css">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | KT Photography</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-   <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <header>
-        <a href="index.html">
-            <h1>KT Photography</h1>
-        </a>
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="project.html">Projects</a></li>
-                <li><a href="services.html">Services and Pricing</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- ========== SITE HEADER & MAIN NAVIGATION ========== -->
+  <header>
+    <a href="index.html">
+      <h1>KT Photography</h1>
+    </a>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ========== END SITE HEADER ========== -->
 
-    <main id="main-content">
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content">
 
-        <section id="inquiry">
-            <h2>Inquire Now</h2>
+    <!-- ----- Inquiry Form ----- -->
+    <section id="inquiry">
+      <h2>Inquire Now</h2>
 
-            <form action="result.html" method="post">
+      <form action="result.html" method="post">
 
-                <div>
-                    <label for="fullname">Full Name</label>
-                    <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name">
-                </div>
+        <div>
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name">
+        </div>
 
-                <div>
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" required placeholder="Enter your email address">
-                </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="Enter your email address">
+        </div>
 
-                <div>
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
-                </div>
+        <div>
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+        </div>
 
-                <div>
-                    <label for="subject">Subject</label>
-                    <select name="subject" id="subject">
-                        <option value="general">General Inquiry</option>
-                        <option value="portrait" selected>Portraits</option>
-                        <option value="landscape">Landscapes</option>
-                        <option value="events">Events</option>
-                    </select>
-                </div>
+        <div>
+          <label for="subject">Subject</label>
+          <select name="subject" id="subject">
+            <option value="general">General Inquiry</option>
+            <option value="portrait" selected>Portraits</option>
+            <option value="landscape">Landscapes</option>
+            <option value="events">Events</option>
+          </select>
+        </div>
 
-                <div>
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Enter your message here..."></textarea>
-                </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Enter your message here..."></textarea>
+        </div>
 
-                <div>
-                    <fieldset>
-                        <legend>Preferred Contact Method</legend>
+        <div>
+          <fieldset>
+            <legend>Preferred Contact Method</legend>
 
-                        <input type="radio" id="pref-email" name="contact_method" value="email" checked>
-                        <label for="pref-email">Email</label>
+            <input type="radio" id="pref-email" name="contact_method" value="email" checked>
+            <label for="pref-email">Email</label>
 
-                        <input type="radio" id="pref-text" name="contact_method" value="text">
-                        <label for="pref-text">Text</label>
-                    </fieldset>
-                </div>
+            <input type="radio" id="pref-text" name="contact_method" value="text">
+            <label for="pref-text">Text</label>
+          </fieldset>
+        </div>
 
-                <div>
-                    <button type="submit">Send Message</button>
-                </div>
+        <div>
+          <button type="submit">Send Message</button>
+        </div>
 
-            </form>
-        </section>
+      </form>
+    </section>
+    <!-- ----- End Inquiry Form ----- -->
 
-        <section id="rates">
-            <h2>Service Rates</h2>
-            <div class="table-wrapper">
-              <table>
-                  <caption>Photography Package Rates</caption>
-                  <thead>
-                      <tr>
-                          <th scope="col">Package Name</th>
-                          <th scope="col">Starting Rate</th>
-                      </tr>
-                  </thead>
-                  <tbody>
-                      <tr>
-                          <th scope="row">Portrait Package</th>
-                          <td>$250</td>
-                      </tr>
-                      <tr>
-                          <th scope="row">Event Package</th>
-                          <td>$600</td>
-                      </tr>
-                      <tr>
-                          <th scope="row">Landscape Fine Art Print</th>
-                          <td>$100</td>
-                      </tr>
-                  </tbody>
-                  <tfoot>
-                      <tr>
-                          <th scope="row">Standard Booking Retainer Required For All Services</th>
-                          <td>$50</td>
-                      </tr>
-                  </tfoot>
-              </table>
-            </div>
-        </section>
+    <!-- ----- Service Rates Table ----- -->
+    <section id="rates">
+      <h2>Service Rates</h2>
+      <div class="table-wrapper">
+        <table>
+          <caption>Photography Package Rates</caption>
+          <thead>
+            <tr>
+              <th scope="col">Package Name</th>
+              <th scope="col">Starting Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Portrait Package</th>
+              <td>$250</td>
+            </tr>
+            <tr>
+              <th scope="row">Event Package</th>
+              <td>$600</td>
+            </tr>
+            <tr>
+              <th scope="row">Landscape Fine Art Print</th>
+              <td>$100</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">Standard Booking Retainer Required For All Services</th>
+              <td>$50</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+    <!-- ----- End Service Rates Table ----- -->
 
-    </main>
+  </main>
+  <!-- ========== END MAIN CONTENT ========== -->
 
-<footer>
+  <!-- ========== SITE FOOTER ========== -->
+  <footer>
     <p>&copy; 2026 KT Photography. All rights reserved.</p>
     <nav aria-label="Footer Navigation">
       <ul>
@@ -133,6 +140,7 @@
       </ul>
     </nav>
   </footer>
+  <!-- ========== END SITE FOOTER ========== -->
 
 </body>
 </html>
